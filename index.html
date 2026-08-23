@@ -1,75 +1,29 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Campusly | 대학생을 위한 채용공고 추천</title>
-    <meta name="description" content="대학생과 취준생을 위한 맞춤형 채용공고 추천 서비스" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="app-shell">
-      <header class="topbar">
-        <a class="brand" href="#top" aria-label="Campusly 홈">
-          <span class="brand-mark">C</span>
-          <span>campusly</span>
-        </a>
-        <nav class="main-nav" aria-label="주요 메뉴">
-          <a class="active" href="#recommendations">추천 공고</a>
-          <a href="#explore">둘러보기</a>
-          <a href="#career">커리어 가이드</a>
-        </nav>
-        <div class="top-actions">
-          <button class="icon-button" type="button" aria-label="알림"><span class="notification-dot"></span>♧</button>
-          <button class="profile-button" type="button"><span class="avatar">김</span><span>김민지</span><span class="chevron">⌄</span></button>
-        </div>
-      </header>
-
-      <main id="top">
-        <section class="hero-section">
-          <div class="hero-copy">
-            <p class="eyebrow">YOUR NEXT STEP</p>
-            <h1>민지님에게 딱 맞는<br /><em>기회</em>를 찾아봤어요.</h1>
-            <p class="hero-description">관심 직무와 전공을 바탕으로 오늘의 추천 공고를 골라봤어요.<br />이번 주, 나에게 맞는 첫 경험을 시작해 보세요.</p>
-            <div class="hero-stats"><span><strong>24</strong>개의 새로운 공고</span><i></i><span>마지막 업데이트 <strong>방금 전</strong></span></div>
-          </div>
-          <div class="hero-art" aria-hidden="true">
-            <div class="sun"></div><div class="spark spark-one">✦</div><div class="spark spark-two">✦</div>
-            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-            <div class="paper-card paper-back"></div><div class="paper-card paper-front"><span class="paper-line long"></span><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-check">✓</span></div>
-            <div class="plant"><span class="leaf leaf-one"></span><span class="leaf leaf-two"></span><span class="leaf leaf-three"></span><span class="pot"></span></div>
-          </div>
-        </section>
-
-        <section class="content-section" id="recommendations">
-          <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>오늘의 추천 공고 <span>24</span></h2></div><button class="text-button" id="resetButton" type="button">모두 보기 <span>→</span></button></div>
-          <div class="toolbar">
-            <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="직무, 회사명, 키워드로 검색" /></label>
-            <div class="filter-group" id="filterGroup">
-              <button class="filter-chip active" data-filter="all" type="button">전체</button><button class="filter-chip" data-filter="인턴" type="button">인턴</button><button class="filter-chip" data-filter="신입" type="button">신입</button><button class="filter-chip" data-filter="아르바이트" type="button">아르바이트</button>
-            </div>
-            <button class="sort-button" id="sortButton" type="button">최신순 <span>↕</span></button>
-          </div>
-          <div class="job-layout">
-            <div class="job-list" id="jobList"></div>
-            <aside class="side-panel">
-              <div class="profile-card">
-                <div class="profile-card-top"><span class="mini-avatar">김</span><div><strong>김민지님의 프로필</strong><span>매칭률을 높여보세요</span></div><span class="profile-arrow">→</span></div>
-                <div class="progress-row"><span>프로필 완성도</span><strong>70%</strong></div><div class="progress"><span style="width: 70%"></span></div><button class="outline-button" type="button">프로필 업데이트</button>
-              </div>
-              <div class="saved-card"><div class="saved-header"><h3>저장한 공고</h3><span id="savedCount">3</span></div><p>관심 있는 공고를 저장해두면<br />마감 전에 다시 알려드릴게요.</p><div class="saved-company-list"><span class="company-dot dot-purple">A</span><span class="company-dot dot-orange">N</span><span class="company-dot dot-blue">K</span><span class="more-saved">+ 더보기</span></div><button class="link-button" type="button">저장한 공고 보기 <span>→</span></button></div>
-              <div class="tip-card"><span class="tip-icon">✦</span><p><strong>이번 주 TIP</strong><br />자소서는 완벽하게 쓰기보다<br /><em>빠르게 지원하고 다듬는 것</em>이 좋아요.</p></div>
-            </aside>
-          </div>
-        </section>
-
-        <section class="explore-section" id="explore"><div><p class="eyebrow">EXPLORE MORE</p><h2>관심 분야에서<br />새로운 가능성을 찾아보세요.</h2></div><div class="category-cards"><button class="category-card lavender" type="button"><span>✎</span><strong>마케팅 · 콘텐츠</strong><small>128개의 공고</small><b>↗</b></button><button class="category-card peach" type="button"><span>⌁</span><strong>개발 · 데이터</strong><small>96개의 공고</small><b>↗</b></button><button class="category-card mint" type="button"><span>♧</span><strong>기획 · PM</strong><small>74개의 공고</small><b>↗</b></button></div></section>
-      </main>
-      <footer><span class="brand small"><span class="brand-mark">C</span><span>campusly</span></span><span>대학생의 다음 스텝을 함께 찾아요.</span><span>© 2024 Campusly</span></footer>
-    </div>
-    <script src="app.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>campusly | 대학생 채용공고 파인더</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">C</span><span>campusly</span></a><nav class="main-nav"><a class="active" href="#finder">공고 찾기</a><a href="#saved">저장한 공고</a><a href="#guide">커리어 가이드</a></nav><div class="top-actions"><button class="notification-button" id="notificationButton" type="button">♧<i></i></button><span class="student-pill">충남대 · 1학년</span></div></header>
+  <main id="top">
+    <section class="hero-section" id="finder"><div class="hero-copy"><p class="eyebrow">YOUR NEXT STEP</p><h1>내게 맞는 첫 기회,<br /><em>지금 찾아볼까요?</em></h1><p class="hero-description">충남대 컴퓨터인공지능학부 1학년을 위한<br />인턴·신입 공고를 추천순으로 모았어요.</p><div class="hero-stats"><strong id="heroCount">0</strong><span>개의 공고를 찾았어요</span><i></i><span>오늘 업데이트</span></div></div><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="spark spark-one">✦</div><div class="spark spark-two">✦</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="paper-card paper-back"></div><div class="paper-card paper-front"><span class="paper-line long"></span><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-check">✓</span></div><div class="plant"><span class="leaf leaf-one"></span><span class="leaf leaf-two"></span><span class="leaf leaf-three"></span><span class="pot"></span></div></div></section>
+    <section class="content-section" id="recommendations"><div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>추천 공고 <span id="resultCount">0</span></h2></div><div class="heading-actions"><button class="notification-link" id="deadlineButton" type="button">마감 임박 <b>2</b></button><button class="text-button" id="resetButton" type="button">필터 초기화 ↺</button></div></div>
+      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="직무, 회사명, 키워드로 검색" /></label><button class="filter-open-button" id="filterOpenButton" type="button">☷ 필터 <b id="filterCount">1</b></button><div class="active-filter-row" id="activeFilterRow"></div><label class="sort-select">추천순 <select id="sortSelect"><option value="recommend">추천순</option><option value="latest">최신순</option><option value="deadline">마감 임박순</option></select>⌄</label></div>
+      <div class="job-layout"><div class="job-list" id="jobList"></div><aside class="side-panel" id="saved"><div class="profile-card"><div class="profile-card-top"><span class="mini-avatar">김</span><div><strong>나의 탐색 기준</strong><span>인턴 · 대전 또는 수도권</span></div><span class="profile-arrow">✦</span></div><div class="criteria-list"><span>급여 공개</span><span>주 5일 / 시간제</span></div><div class="progress"><span></span></div><small>추천 기준이 모두 준비됐어요</small></div><div class="saved-card"><div class="saved-header"><h3>저장한 공고</h3><b id="savedCount">0</b></div><p>마음에 드는 공고를 저장해두면<br />같은 직무의 기회를 이어서 보여드릴게요.</p><div class="saved-company-list" id="savedCompanyList"></div><button class="link-button" id="savedJobsButton" type="button">저장한 공고만 보기 →</button></div><div class="tip-card"><span class="tip-icon">✦</span><p><strong>이번 주 TIP</strong><br />저장한 공고는 같은 직무의<br /><em>비슷한 기회</em>로 이어져요.</p></div></aside></div>
+    </section>
+    <section class="explore-section" id="guide"><div><p class="eyebrow">EXPLORE MORE</p><h2>관심 분야에서<br />가능성을 찾아보세요.</h2></div><div class="category-cards"><button class="category-card lavender" data-category="콘텐츠" type="button"><span>✎</span><strong>마케팅 · 콘텐츠</strong><small>콘텐츠 공고 보기</small><b>↗</b></button><button class="category-card peach" data-category="데이터" type="button"><span>⌁</span><strong>개발 · 데이터</strong><small>데이터 공고 보기</small><b>↗</b></button><button class="category-card mint" data-category="기획" type="button"><span>♧</span><strong>기획 · PM</strong><small>기획 공고 보기</small><b>↗</b></button></div></section>
+  </main>
+  <footer><span class="brand small"><span class="brand-mark">C</span><span>campusly</span></span><span>대학생의 다음 스텝을 함께 찾아요.</span><span>© 2024 Campusly</span></footer>
+</div>
+<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="filter-drawer" id="filterDrawer"><div class="drawer-header"><div><p class="eyebrow">FILTER JOBS</p><h2>조건을 골라주세요</h2></div><button class="close-button" id="filterCloseButton" type="button">×</button></div><div class="filter-body"><fieldset><legend>경력 구분</legend><div class="option-grid"><label><input name="type" value="인턴" type="checkbox" checked /><span>인턴</span></label><label><input name="type" value="신입" type="checkbox" /><span>신입</span></label></div></fieldset><fieldset><legend>근무 지역</legend><div class="option-grid"><label><input name="location" value="대전" type="checkbox" /><span>대전</span></label><label><input name="location" value="수도권" type="checkbox" /><span>수도권</span></label></div></fieldset><fieldset><legend>급여 정보</legend><div class="option-grid"><label><input name="salary" value="공개" type="checkbox" /><span>급여 공개</span></label></div></fieldset><fieldset><legend>근무 일정</legend><div class="option-grid"><label><input name="schedule" value="주 5일" type="checkbox" /><span>주 5일 전일제</span></label><label><input name="schedule" value="시간제" type="checkbox" /><span>주 3일 이하 · 시간제</span></label></div></fieldset><fieldset><legend>회사 규모</legend><div class="option-grid"><label><input name="companySize" value="대기업" type="checkbox" /><span>대기업</span></label><label><input name="companySize" value="스타트업" type="checkbox" /><span>스타트업</span></label></div></fieldset><fieldset><legend>지원 방식</legend><div class="option-grid"><label><input name="application" value="이력서" type="checkbox" /><span>이력서</span></label><label><input name="application" value="자기소개서" type="checkbox" /><span>자기소개서</span></label><label><input name="application" value="포트폴리오" type="checkbox" /><span>포트폴리오 · 과제</span></label></div></fieldset><fieldset><legend>마감 상태</legend><div class="option-grid"><label><input name="deadline" value="마감일" type="checkbox" /><span>마감일 있음</span></label><label><input name="deadline" value="상시" type="checkbox" /><span>상시 모집</span></label></div></fieldset></div><div class="drawer-footer"><button class="ghost-button" id="drawerResetButton" type="button">초기화</button><button class="primary-button" id="applyFiltersButton" type="button">공고 <span id="drawerResultCount">0</span>개 보기</button></div></aside>
+<section class="job-modal" id="jobModal"><button class="close-button modal-close" id="modalCloseButton" type="button">×</button><div id="modalContent"></div></section><div class="modal-backdrop" id="modalBackdrop"></div><div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
 </html>
