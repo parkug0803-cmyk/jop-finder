@@ -1,0 +1,61 @@
+활용신청 상세기능정보
+활용신청한 상세기능 정보를 작성하는 표입니다. 순번, 상세기능, 설명, 일일 트래픽, 미리보기 순으로 나열됩니다.
+No.	상세기능	설명	일일 트래픽	미리보기
+1	채용공시 상세조회
+/detail	공공기관에서 공시하는 채용공고의 채용전형단계, 채용첨부파일 메타정보 상세조회	1000	닫기
+요청변수(Request Parameter)
+
+선택한 활용신청 정보의 요청변수를 항목명, 샘플데이터, 설명 순으로 안내합니다.
+항목명	샘플데이터	설명
+serviceKey	
+-
+공공데이터포털에서 받은 인증키
+resultType	
+json
+응답형태 [기본값: json]
+sn	
+264852
+채용공시 일련번호
+2
+채용공시 목록조회
+/list
+공공기관에서 공시하는 채용공시 목록 조회
+1000
+닫기
+요청변수(Request Parameter)
+
+선택한 활용신청 정보의 요청변수를 항목명, 샘플데이터, 설명 순으로 안내합니다.
+serviceKey
+-
+acbgCondLst
+R7010,R7050
+hireTypeLst
+R1010
+instClsf
+05
+instType
+A2005
+ncsCdLst
+R600006
+numOfRows
+10
+ongoingYn
+Y
+pageNo
+4
+pbancBgngYmd
+2023-07-01
+pbancEndYmd
+2023-12-10
+pblntInstCd
+C0203
+recrutPbancTtl
+보훈
+recrutSe
+R2030
+replmprYn
+N
+resultType
+json
+workRgnLst
+R3013
